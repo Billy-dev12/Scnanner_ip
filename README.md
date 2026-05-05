@@ -14,6 +14,16 @@
 - **Interaktif**: Antarmuka berbasis menu yang memudahkan pemilihan target.
 - **Output XML**: Hasil deep scan disimpan ke dalam file `output.xml` untuk analisis lebih lanjut.
 
+## ⚡ Quick Install (Linux Only)
+
+Bagi pengguna Linux, Anda bisa langsung menginstal alat ini dengan perintah satu baris (one-liner) berikut:
+
+```bash
+curl -sSfL https://raw.githubusercontent.com/Billy-dev12/Scnanner_ip/main/install.sh | bash
+```
+
+*Perintah ini akan mendownload binary, memberikan izin eksekusi, dan memindahkannya ke `/usr/local/bin`.*
+
 ## 📋 Prasyarat
 
 Sebelum menjalankan alat ini, pastikan Anda telah menginstal dependensi berikut:
